@@ -1,5 +1,5 @@
 {
-  "tipo": "SARIMAX (statsmodels)",
+  "tipo": "SARIMAX ", 
   "order": [
     0,
     0,
